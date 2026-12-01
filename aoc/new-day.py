@@ -15,11 +15,10 @@ Options:
 """
 
 import re
-from datetime import date
 
 from docopt import docopt
 
-from aoc import ROOT, check_date, download_day
+from aoc import ROOT, TODAY, check_date, download_day
 
 TEMPLATE = '''"""{title}"""
 
@@ -72,9 +71,8 @@ if __name__ == "__main__":
         year = int(args["<year>"])
         day = int(args["<day>"])
     else:
-        today = date.today()
-        year = today.year
-        day = today.day
+        year = TODAY.year
+        day = TODAY.day
 
     if check_date(year, day):
         create_puzzle_file(year, day)

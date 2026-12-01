@@ -1,8 +1,11 @@
 from configparser import ConfigParser
+from datetime import date
 from pathlib import Path
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).parents[1]
+TODAY = date.today()
+
 CONFIG = ConfigParser()
 CONFIG.read(ROOT / "config.txt")
 REQUEST_HEADER = {
@@ -21,7 +24,11 @@ def puzzle_dates() -> set[tuple[int, int]]:
     dates = set()
     for year in range(2015, 2025):
         dates.update([(year, day) for day in range(1, 26)])
-    dates.update([(2025, day) for day in range(1, 13)])
+    for year in range(2025, TODAY.year):
+        dates.update([(year, day) for day in range(1, 13)])
+    if TODAY.month == 12:
+        end_day = min(13, TODAY.day + 1)
+        dates.update([(TODAY.year, TODAY.day) for day in range(1, end_day)])
     return dates
 
 

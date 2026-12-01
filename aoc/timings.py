@@ -11,11 +11,10 @@ To recalculate everything, delete timings.json and run again.
 import json
 import re
 import sys
-from datetime import date
 from importlib import import_module
 from time import time
 
-from aoc import ROOT, SOLUTIONS, puzzle_dates
+from aoc import ROOT, SOLUTIONS, TODAY, puzzle_dates
 
 TIMINGS = ROOT / "timings.json"
 if not TIMINGS.exists():
@@ -124,7 +123,7 @@ def update_readme(timings: dict) -> None:
         "&emsp;&emsp;:x: = Unsolved\n\n"
     )
     footer = (
-        f"\n\n_(last update: {date.today().isoformat()} - "
+        f"\n\n_(last update: {TODAY.isoformat()} - "
         "computed on an Intel i5 13600K)_\n"
     )
     dates = puzzle_dates()
