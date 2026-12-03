@@ -63,7 +63,7 @@ def calculate_timings() -> dict[str, dict[str, list[float | None]]]:
                 timings[year][day] = [None for _ in day_solutions]
             if any(s and not t for s, t in zip(day_solutions, timings[year][day])):
                 timings[year][day] = puzzle_timing(year, day, day_solutions)
-                print(f"{year}-{day}: {timings[year][day]} ms")
+                print(f"{year}-{day:>02}: {timings[year][day]} ms")
 
     return timings
 

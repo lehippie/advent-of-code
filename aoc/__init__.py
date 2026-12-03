@@ -28,7 +28,7 @@ def puzzle_dates() -> set[tuple[int, int]]:
         dates.update([(year, day) for day in range(1, 13)])
     if TODAY.month == 12:
         end_day = min(13, TODAY.day + 1)
-        dates.update([(TODAY.year, TODAY.day) for day in range(1, end_day)])
+        dates.update([(TODAY.year, day) for day in range(1, end_day)])
     return dates
 
 
