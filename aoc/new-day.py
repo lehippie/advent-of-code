@@ -27,7 +27,7 @@ from aoc.puzzle import Puzzle
 
 class Today(Puzzle):
     def parser(self):
-        pass
+        print(self.input)
 
     def part_one(self):
         return super().part_one()
