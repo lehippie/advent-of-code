@@ -39,7 +39,7 @@ class Today(Puzzle):
                 for button in self.buttons:
                     n2 = button(n)
                     if len(str(n2)) <= 4:
-                        next_numbers.add(button(n))
+                        next_numbers.add(n2)
             if next_numbers == numbers:
                 break
             numbers = next_numbers
