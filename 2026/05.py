@@ -8,9 +8,9 @@ class Today(Puzzle):
         self.buttons = []
         for button in self.input[0].split():
             if button[1] == "*":
-                self.buttons.append(lambda a, b=int(button[2]),: a * b)
+                self.buttons.append(lambda a, b=int(button[2]): a * b)
             elif button[1] == "/":
-                self.buttons.append(lambda a, b=int(button[2]),: a // b)
+                self.buttons.append(lambda a, b=int(button[2]): a // b)
             elif button[2] == "-":
                 repl = str.maketrans({button[1]: button[4]})
                 self.buttons.append(lambda a, r=repl: int(str(a).translate(r)))
