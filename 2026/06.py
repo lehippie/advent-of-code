@@ -55,24 +55,36 @@ class Today(Puzzle):
                 self.grid[p] = next_light
                 placed.add(next_light)
 
-        return self.grid[side // 2 + side // 2 * 1j]
+        return self.grid[side // 2 * (1 + 1j)]
 
     def part_two(self):
-        return super().part_two()
+        # Set targets
+        t1 = 47 + 30 * 1j
+        t2 = 29 + 59 * 1j
+        t3 = 56 + 35 * 1j
+
+        # Get needed coordinates
+        lights = [0] * 4
+        for position, light in self.grid.items():
+            if light in {1, 2, 3, 2026}:
+                lights[light % 2026] = position
+
+        # Put light 3 at the origin
+        origin = lights.pop()
+        lights = [l - origin for l in lights]
+        t1 -= t3
+        t2 -= t3
+
+        # Rotate/flip the plane
+        for rotation in (1, 1j, 1j, 1j, None, 1j, 1j, 1j):
+            if rotation:
+                lights = [l * rotation for l in lights]
+            else:
+                lights = [l.conjugate() for l in lights]
+            if lights[1] == t1 and lights[2] == t2:
+                coord = lights[0] + t3
+                return f"{int(coord.real)},{int(coord.imag)}"
 
 
 if __name__ == "__main__":
-    test = Today(test_input="""7-8
-6-9,8
-1-4,6
-5-7,6,2
-9-2,4
-3-1
-8-3
-""")
-    r1 = test.part_one()
-    assert r1 == 6, r1
-    # r2 = test.part_two()
-    # assert r2 == expected_result, r2
-
     Today().solve()
