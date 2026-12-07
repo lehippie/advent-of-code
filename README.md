@@ -12,7 +12,7 @@ Advent of Code solutions in python 3
 |4|:green_square::green_square:|:x:|:x:|:x:|:green_square::green_square:|:zap::zap:|:green_square::green_square:|:zap::zap:|:zap::zap:|:green_square::zap:|:green_square::green_square:|:green_square::green_square:|
 |5|:zap::zap:|:x:|:x:|:x:|:zap::zap:|:zap::zap:|:green_square::green_square:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::green_square:|
 |6|:green_square::green_square:|:x:|:x:|:x:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::blue_square:|:zap::zap:|:zap::zap:|
-|7|:zap::zap:|:x:|:x:|:x:|:zap::green_square:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:green_square::blue_square:|:zap::zap:|:x:|
+|7|:zap::zap:|:x:|:x:|:x:|:zap::green_square:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:green_square::blue_square:|:zap::zap:|:zap::x:|
 |8|:zap::zap:|:x:|:x:|:x:|:zap::zap:|:zap::green_square:|:zap::zap:|:green_square::green_square:|:zap::green_square:|:zap::zap:|:green_square::green_square:||
 |9|:green_square::zap:|:x:|:x:|:x:|:zap::green_square:|:zap::green_square:|:green_square::green_square:|:zap::green_square:|:zap::zap:|:zap::blue_square:|:green_square::x:||
 |10|:green_square::blue_square:|:x:|:x:|:x:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:x:||
