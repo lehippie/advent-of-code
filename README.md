@@ -13,8 +13,8 @@ Advent of Code solutions in python 3
 |5|:zap::zap:|:x:|:x:|:x:|:zap::zap:|:zap::zap:|:green_square::green_square:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::green_square:|
 |6|:green_square::green_square:|:x:|:x:|:x:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::blue_square:|:zap::zap:|:zap::zap:|
 |7|:zap::zap:|:x:|:x:|:x:|:zap::green_square:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:green_square::blue_square:|:zap::zap:|:zap::x:|
-|8|:zap::zap:|:x:|:x:|:x:|:zap::zap:|:zap::green_square:|:zap::zap:|:green_square::green_square:|:zap::green_square:|:zap::zap:|:green_square::green_square:|:zap::x:|
-|9|:green_square::zap:|:x:|:x:|:x:|:zap::green_square:|:zap::green_square:|:green_square::green_square:|:zap::green_square:|:zap::zap:|:zap::blue_square:|:green_square::x:||
+|8|:zap::zap:|:x:|:x:|:x:|:zap::zap:|:zap::green_square:|:zap::zap:|:green_square::green_square:|:zap::green_square:|:zap::zap:|:green_square::green_square:|:zap::zap:|
+|9|:green_square::zap:|:x:|:x:|:x:|:zap::green_square:|:zap::green_square:|:green_square::green_square:|:zap::green_square:|:zap::zap:|:zap::blue_square:|:green_square::x:|:x:|
 |10|:green_square::blue_square:|:x:|:x:|:x:|:green_square::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:zap::zap:|:x:||
 |11|:green_square::green_square:|:x:|:x:|:x:|:green_square::green_square:|:green_square::blue_square:|:green_square::green_square:|:zap::green_square:|:green_square::green_square:|:zap::green_square:|:x:||
 |12|:zap::zap:|:x:|:x:|:x:|:zap::blue_square:|:zap::zap:|:green_square::green_square:|:green_square::green_square:|:green_square::green_square:|:green_square::green_square:|:x:||
@@ -32,4 +32,4 @@ Advent of Code solutions in python 3
 |24|:green_square::green_square:|:x:|:x:|:x:|:x:|:zap::green_square:|:skull::skull:|:x:|:green_square::x:|:zap::x:|||
 |25|:green_square:|:x:|:x:|:x:|:x:|:green_square:|:green_square:|:zap:|:zap:|:x:|||
 
-_(last update: 2026-12-08 - computed on an Intel i5 13600K)_
+_(last update: 2026-12-09 - computed on an Intel i5 13600K)_
