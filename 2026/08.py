@@ -42,7 +42,7 @@ class Today(Puzzle):
 
         As the characters are added in reverse, the distance to L is equal to the
         distance from the start of the letters about to be copied, which has an index
-        of step - 1.
+        equal to "step - 1".
         """
 
         def letter(i, seed):
@@ -52,7 +52,7 @@ class Today(Puzzle):
             else:
                 step = ceil((sqrt(8 * (i - n + 1) + 1) - 1) / 2)
                 L = int(step * (step + 1) / 2)
-                return letter(step + L - (i - n) - 2, seed)
+                return letter((step - 1) + (L - i) + (n - 1), seed)
 
         start = self.start + 100000000000000
         password = []
